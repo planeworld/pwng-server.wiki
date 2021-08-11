@@ -15,12 +15,12 @@ JSON-RPC 2.0 is a server-client based protocol. In general, pwng-server will ans
 Subscription topics are
 * prefixed with _sub__ and _unsub__, respectively
 * suffixed with update frequency, which is
-  * _f0:  inf Hz
-  * _f01: 0.1 Hz
-  * _f05: 0.5 Hz
-  * _f1:  1.0 Hz
-  * _f5:  5.0 Hz
-  * _f10: 10.0 Hz
+  * _f0:  every server update
+  * _f01: each 0.1s
+  * _f05: each 0.5s
+  * _f1:  each 1s
+  * _f5:  each 5s
+  * _f10: each 10s
 
 
 
