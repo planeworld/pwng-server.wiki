@@ -16,6 +16,11 @@ There are two different types of pwng-client-side JSON-RPC-requests, commands an
 
 Commands always start with the prefix _cmd__ while subscriptions are prefixed by _sub__ / _unsub__.
 
+For now, there are three commands:
+* cmd_start_simulation
+* cmd_stop_simulation
+* cmd_shutdown
+
 Subscription topics are
 * prefixed with _sub__ and _unsub__
 * suffixed with update frequency, which is
@@ -25,8 +30,5 @@ Subscription topics are
   * _f1:  each 1s
   * _f5:  each 5s
   * _f10: each 10s
-
-
-
-
+Suffixes will be implemented soon.
 
