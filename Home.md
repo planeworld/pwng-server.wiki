@@ -33,5 +33,5 @@ Subscription topics are
   * _f5:  each 5s
   * _f10: each 10s
 
-Suffixes will be implemented soon as well as descriptions of subscription topics.
+Suffixes will be implemented and description of subscription topics will be described soon.
 
