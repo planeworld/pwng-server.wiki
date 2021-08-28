@@ -11,7 +11,7 @@ For this section it is important to distinguish PWng Application API (PWAA) from
 
 JSON-RPC 2.0 is a server-client based protocol. In general, pwng-server will answer request from the client, but there are also cases, where pwng-server might have a request for the client. Therefore, pwng-server and pwng-client may both act as j-server and j-client.
 
-### Subscriptions and commands
+### Subscriptions and Commands
 There are two different types of pwng-client-side JSON-RPC-requests, commands and subscriptions. Commands are single JSON-RPC-requests, that will lead to an answer (JSON-RPC-result/-error) from pwng-server. Subscriptions will also get a response, signaling if subscription succeeded, but trigger frequent updates from pwng-server. These updates are sent as JSON-RPC-notifications.
 
 Commands always start with the prefix _cmd__ while subscriptions are prefixed by _sub__/_unsub__.
