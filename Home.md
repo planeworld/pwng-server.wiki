@@ -12,8 +12,8 @@ For this section it is important to understand the relationship between PWng App
 
 | PWAA-client | PWAA-server | JSON-RPC-client | JSON-RPC-server |
 ---|---|---|---
-|subscribe / unsubscribe|         | Request |              |
-|                       | publish |         | Notification |
+|subscribe / unsubscribe|    -     | request |     -         |
+|                       | publish |     -    | notification |
 
 ### Subscriptions and Commands
 There are two different types of pwng-client-side JSON-RPC-requests, commands and subscriptions. Commands are single JSON-RPC-requests, that will lead to an answer (JSON-RPC-result/-error) from pwng-server. Subscriptions will also get a response, signaling if subscription succeeded, but trigger frequent updates from pwng-server. These updates are sent as JSON-RPC-notifications.
