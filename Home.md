@@ -10,6 +10,8 @@ For this section it is important to understand the relationship between PWng App
 * JSON-RPC is a client-server communication that is independent of the underlying protocol. The client may send requests or notifications to the server. The server will respond with a result when getting a request. In case of a simple notification, there is no response.
 * PWAA is build as an application protocol on top of JSON-RCP. It is important to understand, that PWAA-server and PWAA-client may both act as JSON-RPC-server and JSON-RPC-client. This allows for peer-based communication and the implementation of a publish-subscribe model.
 
+The following table shows JSON-RPC utilisation for PWAA-clientside subscriptions and commands:
+
 | PWAA-client | PWAA-server | JSON-RPC-client | JSON-RPC-server |
 ---|---|---|---
 |subscribe / unsubscribe|    -     | request |     result         |
