@@ -12,7 +12,7 @@ For this section it is important to understand the relationship between PWng App
 
 | PWAA-client | PWAA-server | JSON-RPC-client | JSON-RPC-server |
 ---|---|---|---
-|subscribe / unsubscribe|    -     | request |     -         |
+|subscribe / unsubscribe|    -     | request |     result         |
 |                       | publish |     -    | notification |
 
 ### Subscriptions and Commands
