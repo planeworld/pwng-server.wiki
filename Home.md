@@ -5,11 +5,11 @@ Planeworld Next Generation uses JSON-RPC 2.0 for communication via websocket. Fo
 * the specification: [JSON-RPC 2.0 Specification](http://www.simple-is-better.org/json-rpc/jsonrpc20.html)
 
 ### Server-Client Relationship
-For this section it is important to distinguish PWng Application API (PWAA) from JSON-RPC communication protocol when it comes to server-client definitions
-1. The PwNG application server will be called pwng-server in the following, the client will be called pwng-client accordingly.
-2. The JSON-RPC 2.0 server will be called j-server in the following, the client will be called j-client accordingly.
+For this section it is important to understand the relationship between PWng Application API (PWAA) and JSON-RPC communication protocol.
 
-JSON-RPC 2.0 is a server-client based protocol. In general, pwng-server will answer request from the client, but there are also cases, where pwng-server might have a request for the client. Therefore, pwng-server and pwng-client may both act as j-server and j-client.
+* JSON-RPC is a client-server communication that is independent of the underlying protocol. The client may send requests or notifications to the server. The server will respond with a result when getting a request. In case of a simple notification, there is no response.
+* PWAA is build as an application protocol on top of JSON-RCP. It is important to understand, that PWAA-server and PWAA-client may both act as JSON-RPC-server and JSON-RPC-client. This allows for peer-based communication and the implementation of a publish-subscribe model.
+
 
 ### Subscriptions and Commands
 There are two different types of pwng-client-side JSON-RPC-requests, commands and subscriptions. Commands are single JSON-RPC-requests, that will lead to an answer (JSON-RPC-result/-error) from pwng-server. Subscriptions will also get a response, signaling if subscription succeeded, but trigger frequent updates from pwng-server. These updates are sent as JSON-RPC-notifications.
