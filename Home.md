@@ -15,7 +15,7 @@ The following table shows JSON-RPC utilisation for subscriptions, publications, 
 | PWAA-client | PWAA-server | JSON-RPC-client | JSON-RPC-server |
 ---|---|---|---
 |subscribe / unsubscribe|    acknowledge     | request |     result         |
-|        -              | publish |     -    | notification |
+|        -              | publish |     notification    |  - |
 |        command              | response |     request    |  result |
 
 ### Subscriptions and Commands
