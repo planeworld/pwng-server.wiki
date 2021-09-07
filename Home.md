@@ -12,14 +12,17 @@ For this section it is important to understand the relationship between PWng App
 
 The following table shows JSON-RPC utilisation for subscriptions, publications, and commands on PWAA layer:
 
-|   | PWAA-client | PWAA-server |
+| Act as  | PWAA-client | PWAA-server |
 ---|---|---
+||||
 | |**subscribe / unsubscribe**|    **acknowledge**     | 
 |_JSON-RPC-client_ | _request_ |    -    |
 |_JSON-RPC-server_|        - |  _result_ |
+||||
 | |        **command**              | **response** |
 |_JSON-RPC-client_ | _request_ |    - | 
 |_JSON-RPC-server_ |   -      | _result_ |
+||||
 | |          -            | **publish** |
 |_JSON-RPC-client_ | - |  _notification_ | 
 |_JSON-RPC-server_|   -      |  -  |
