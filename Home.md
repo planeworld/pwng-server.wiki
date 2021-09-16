@@ -34,7 +34,8 @@ There are two different types of pwng-client-side JSON-RPC-requests, commands an
 Commands always start with the prefix _cmd__ while subscriptions are prefixed by _sub__ / _unsub__.
 
 #### Commands
-For now, there are three commands:
+For now, there are four commands:
+* cmd_accelerate_simulation <factor>
 * cmd_start_simulation
 * cmd_stop_simulation
 * cmd_shutdown
