@@ -35,7 +35,7 @@ Commands always start with the prefix _cmd__ while subscriptions are prefixed by
 
 #### Commands
 For now, there are four commands:
-* cmd_accelerate_simulation <factor>
+* cmd_accelerate_simulation \<factor\>
 * cmd_start_simulation
 * cmd_stop_simulation
 * cmd_shutdown
