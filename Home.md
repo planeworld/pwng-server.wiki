@@ -44,12 +44,12 @@ For now, there are four commands:
 Subscription topics are
 * prefixed with _sub__ and _unsub__
 * suffixed with update frequency, which is
-  * _f0:  every server update
-  * _f01: each 0.1s
-  * _f05: each 0.5s
-  * _f1:  each 1s
-  * _f5:  each 5s
-  * _f10: each 10s
+  * _evt:  event-based
+  * _s01: each 0.1s
+  * _s05: each 0.5s
+  * _s1:  each 1s
+  * _s5:  each 5s
+  * _s10: each 10s
 
 Suffixes will be implemented and description of subscription topics will be described soon.
 
