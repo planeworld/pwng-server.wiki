@@ -44,7 +44,7 @@ For now, there are four commands:
 
 #### Subscriptions
 Subscription topics are
-* prefixed with _sub__ and _unsub__
+* prefixed with _sub__ and _uns__
 * suffixed with update frequency, which is
   * _evt:  event-based
   * _s01: each 0.1s
