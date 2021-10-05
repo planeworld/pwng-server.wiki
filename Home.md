@@ -31,7 +31,9 @@ The following table shows JSON-RPC utilisation for subscriptions, publications, 
 ### Subscriptions and Commands
 There are two different types of pwng-client-side JSON-RPC-requests, commands and subscriptions. Commands are single JSON-RPC-requests, that will lead to an answer (JSON-RPC-result/-error) from pwng-server. Subscriptions will also get a response, signaling if subscription succeeded, but trigger frequent updates from pwng-server. These updates are sent as JSON-RPC-notifications.
 
-Commands always start with the prefix _cmd__ while subscriptions are prefixed by _sub__ / _unsub__.
+Commands and subscriptions as defined in the following paragraphs are specified in the _method_ field of the JSON-RPC-request.
+
+Commands always start with the prefix _cmd__ while subscriptions are prefixed by _sub__ / _uns__.
 
 #### Commands
 For now, there are four commands:
@@ -51,6 +53,11 @@ Subscription topics are
   * _s5:  each 5s
   * _s10: each 10s
 
-Suffixes will be implemented and description of subscription topics will be described soon.
+Description of subscription topics are shown in the following table:
+| topic | description | evt | s01 | s05 | s1 | s5 | s10 |
+ ---|---|---|---|---|---|---|---
+sub_galaxy_data | subscribe to galaxy data, currently, the galaxy is only transmitted once and stays static | x | - | - | - | - | - |
+
+
 
 ## Galaxy Examples
